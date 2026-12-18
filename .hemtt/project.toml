@@ -1,0 +1,17 @@
+name = "KAT CPR Timer"
+prefix = "cprtimer"
+author = "AndrejStreicher"
+mainprefix = "x"
+
+[version]
+major = 1
+minor = 0
+patch = 0
+git_hash = 0
+
+[files]
+include = [
+    "mod.cpp",
+    "README.md",
+    "LICENSE.md",
+]

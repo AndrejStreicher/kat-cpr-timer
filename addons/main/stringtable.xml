@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project name="cprtimer">
+    <Package name="main">
+        <Key ID="STR_cprtimer_main_Category">
+            <English>KAT CPR Timer</English>
+            <Czech>KAT CPR Timer</Czech>
+        </Key>
+        <Key ID="STR_cprtimer_main_Join">
+            <English>%1 and %2</English>
+            <Czech>%1 a %2</Czech>
+        </Key>
+        <Key ID="STR_cprtimer_main_Message">
+            <English>You have been doing CPR for %1</English>
+            <Czech>KPR provádíte již %1</Czech>
+        </Key>
+        <Key ID="STR_cprtimer_main_Minutes_Few">
+            <English>%1 minutes</English>
+            <Czech>%1 minuty</Czech>
+        </Key>
+        <Key ID="STR_cprtimer_main_Minutes_Many">
+            <English>%1 minutes</English>
+            <Czech>%1 minut</Czech>
+        </Key>
+        <Key ID="STR_cprtimer_main_Minutes_One">
+            <English>%1 minute</English>
+            <Czech>%1 minutu</Czech>
+        </Key>
+        <Key ID="STR_cprtimer_main_Seconds_Few">
+            <English>%1 seconds</English>
+            <Czech>%1 sekundy</Czech>
+        </Key>
+        <Key ID="STR_cprtimer_main_Seconds_Many">
+            <English>%1 seconds</English>
+            <Czech>%1 sekund</Czech>
+        </Key>
+        <Key ID="STR_cprtimer_main_Seconds_One">
+            <English>%1 second</English>
+            <Czech>%1 sekundu</Czech>
+        </Key>
+        <Key ID="STR_cprtimer_main_Setting_Enabled">
+            <English>Enabled</English>
+            <Czech>Povoleno</Czech>
+        </Key>
+        <Key ID="STR_cprtimer_main_Setting_Enabled_Tooltip">
+            <English>Show how long you have been doing CPR on each KAT CPR pass.</English>
+            <Czech>Zobrazovat, jak dlouho provádíte KPR, při každém cyklu KPR v KAT.</Czech>
+        </Key>
+        <Key ID="STR_cprtimer_main_Setting_Size">
+            <English>Message size</English>
+            <Czech>Velikost zprávy</Czech>
+        </Key>
+        <Key ID="STR_cprtimer_main_Setting_Size_Tooltip">
+            <English>Size of the CPR time message. KAT uses 1.5 for its messages.</English>
+            <Czech>Velikost zprávy o délce KPR. KAT používá pro své zprávy 1,5.</Czech>
+        </Key>
+    </Package>
+</Project>
